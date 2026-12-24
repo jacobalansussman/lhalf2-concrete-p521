@@ -1,7 +1,7 @@
 /*
  * secp256k1_lhalf2_bench.c
  *
- * Real C99 hardware benchmark (Bridge 54) comparing apples-to-apples:
+ * Real C99 hardware benchmark comparing apples-to-apples:
  *   1. Real Montgomery-batched 256-bit secp256k1 EC point addition (Pollard's rho step!)
  *      using exact Solinas reduction mod p = 2^256 - 2^32 - 977 (uint64_t[4] + __uint128_t).
  *   2. Real d=9 (2^18 = 262,144 FP64, 2 MB L2-cache) in-place Fast Walsh-Hadamard Transform.
