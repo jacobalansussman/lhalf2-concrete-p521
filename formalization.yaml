@@ -40,6 +40,13 @@ sources:
     relationship: background
     location: "Notes 000011 and 000211"
     note: "Motivates the non-CM 4D NIST P-521 classical audit and Tripwire opt-out collapse theorem."
+  - title: "Concrete Classical and 40-Qubit Hybrid L_l[1/2, 2] Budgets for secp256k1, NIST P-384, and P-521: Self-Dual Lattices, Four Simulation Barriers, and Prime-Field Obstructions"
+    authors: ["Jacob Sussman"]
+    id: "hexagon:2612.06900v1"
+    type: paper
+    relationship: formalizes
+    location: "https://hexagonmath.org/abs/2612.06900"
+    note: "Companion manuscript formally verified by this standalone Lean 4 package."
 related_formalizations: []
 status:
   scope: >-
