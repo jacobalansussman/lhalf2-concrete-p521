@@ -47,7 +47,10 @@ sources:
     relationship: formalizes
     location: "https://hexagonmath.org/abs/2612.06900"
     note: "Companion manuscript formally verified by this standalone Lean 4 package."
-related_formalizations: []
+related_formalizations:
+  - id: "https://prove2.me/theorems/d873c96d-d81a-511f-b366-634c6702f50e"
+    relationship: other
+    note: "Prove2.me 6-node verified DAG (Lean v4.33.1 / Mathlib 0df444a, 6/6 Proved, public)."
 status:
   scope: >-
     All ten Challenge theorems are proved unconditionally over arbitrary R, Q, Z, N, or commutative rings G with zero custom definitions in their types. The 16 library modules (80 theorems total) combine these general algebraic/analytic barrier theorems with exact arithmetic witnesses certifying the concrete secp256k1, NIST P-384, and NIST P-521 bit budgets, cyclotomic F_{p^14} CRT harvests, and C99 FWHT vs. Pollard-rho timings obtained in the companion scripts. End-to-end asymptotic L_l[1/2, 2] correctness of the underlying theta-summation algorithm is referenced from prior work (Kiltz, hexagon:2612.03048v1; Sussman, hexagon:2612.03397v1 and hexagon:2612.05203v1) and is not re-proved here.
