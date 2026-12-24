@@ -59,6 +59,9 @@ sources:
       proves 6 strictly stronger, general mathematical theorems underlying Sections 1.3, 2.3, 2.5, 3,
       4.1-4.2, 5.1-5.2, and 6.1 of the paper.
 related_formalizations:
+  - id: "https://prove2.me/theorems/7be186cf-ec2e-500b-ba1a-351760879d2d"
+    relationship: other
+    note: "Prove2.me v2 7-node verified DAG (Lean v4.33.1 / Mathlib 0df444a, 7/7 Proved, public) mirroring all 6 upgraded headline theorems (L_q[1/2,2] saddle point, A_2/D_4 isoduality, WHT uncertainty, exponential sign-problem blowup, and coprime torsion splitting)."
   - id: "https://prove2.me/theorems/d873c96d-d81a-511f-b366-634c6702f50e"
     relationship: other
     note: >-
